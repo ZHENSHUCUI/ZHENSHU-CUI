@@ -1,2 +1,3 @@
 # ZHENSHU-CUI
-Personal academic portfolio
+
+MSc Data Science student at the University of Sheffield
